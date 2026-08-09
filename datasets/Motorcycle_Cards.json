@@ -1,0 +1,364 @@
+{
+    "dataset_type": "motorcycle",
+
+    "features": {
+        "Engine_displacement_cc": {
+            "unit": "cc"
+        },
+        "Engine_power_ps": {
+            "unit": "PS"
+        },
+        "Engine_speed_rpm": {
+            "unit": "rpm"
+        },
+        "Top_speed_kmh": {
+            "unit": "km/h"
+        },
+        "Weight_kg": {
+            "unit": "kg"
+        }
+    },
+
+    "cards": [
+        {
+            "name": "HONDA-CBR-900",
+            "values": {
+                "Engine_displacement_cc": 893,
+                "Engine_power_ps": 98,
+                "Engine_speed_rpm": 10000,
+                "Top_speed_kmh": 225,
+                "Weight_kg": 199
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSX-R",
+            "values": {
+                "Engine_displacement_cc": 1100,
+                "Engine_power_ps": 148,
+                "Engine_speed_rpm": 12500,
+                "Top_speed_kmh": 260,
+                "Weight_kg": 204
+            }
+        },
+
+        {
+            "name": "BUELL-XB-9-SX",
+            "values": {
+                "Engine_displacement_cc": 984,
+                "Engine_power_ps": 84,
+                "Engine_speed_rpm": 7400,
+                "Top_speed_kmh": 211,
+                "Weight_kg": 205
+            }
+        },
+
+        {
+            "name": "MARTIN-1200",
+            "values": {
+                "Engine_displacement_cc": 1157,
+                "Engine_power_ps": 125,
+                "Engine_speed_rpm": 10800,
+                "Top_speed_kmh": 240,
+                "Weight_kg": 195
+            }
+        },
+
+        {
+            "name": "HONDA-XX",
+            "values": {
+                "Engine_displacement_cc": 1137,
+                "Engine_power_ps": 165,
+                "Engine_speed_rpm": 11500,
+                "Top_speed_kmh": 290,
+                "Weight_kg": 208
+            }
+        },
+
+        {
+            "name": "HONDA-CBR-900-1",
+            "values": {
+                "Engine_displacement_cc": 919,
+                "Engine_power_ps": 128,
+                "Engine_speed_rpm": 10000,
+                "Top_speed_kmh": 255,
+                "Weight_kg": 190
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSX-R-1300",
+            "values": {
+                "Engine_displacement_cc": 1280,
+                "Engine_power_ps": 176,
+                "Engine_speed_rpm": 12500,
+                "Top_speed_kmh": 275,
+                "Weight_kg": 190
+            }
+        },
+
+        {
+            "name": "SUZUKI-B-KING",
+            "values": {
+                "Engine_displacement_cc": 1299,
+                "Engine_power_ps": 200,
+                "Engine_speed_rpm": 9800,
+                "Top_speed_kmh": 290,
+                "Weight_kg": 215
+            }
+        },
+
+        {
+            "name": "BMW-K-1200",
+            "values": {
+                "Engine_displacement_cc": 1157,
+                "Engine_power_ps": 163,
+                "Engine_speed_rpm": 8250,
+                "Top_speed_kmh": 210,
+                "Weight_kg": 237
+            }
+        },
+
+        {
+            "name": "KAWASAKI-ZX9R",
+            "values": {
+                "Engine_displacement_cc": 899,
+                "Engine_power_ps": 143,
+                "Engine_speed_rpm": 11000,
+                "Top_speed_kmh": 274,
+                "Weight_kg": 225
+            }
+        },
+
+        {
+            "name": "APRILIA",
+            "values": {
+                "Engine_displacement_cc": 998,
+                "Engine_power_ps": 125,
+                "Engine_speed_rpm": 7250,
+                "Top_speed_kmh": 275,
+                "Weight_kg": 187
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSF-1200T",
+            "values": {
+                "Engine_displacement_cc": 1157,
+                "Engine_power_ps": 125,
+                "Engine_speed_rpm": 12000,
+                "Top_speed_kmh": 255,
+                "Weight_kg": 200
+            }
+        },
+
+        {
+            "name": "MERCH-131",
+            "values": {
+                "Engine_displacement_cc": 2147,
+                "Engine_power_ps": 127,
+                "Engine_speed_rpm": 6000,
+                "Top_speed_kmh": 250,
+                "Weight_kg": 192
+            }
+        },
+
+        {
+            "name": "KAWA-GPZ",
+            "values": {
+                "Engine_displacement_cc": 1570,
+                "Engine_power_ps": 75,
+                "Engine_speed_rpm": 4500,
+                "Top_speed_kmh": 200,
+                "Weight_kg": 260
+            }
+        },
+
+        {
+            "name": "SACHS-1000",
+            "values": {
+                "Engine_displacement_cc": 998,
+                "Engine_power_ps": 100,
+                "Engine_speed_rpm": 9000,
+                "Top_speed_kmh": 290,
+                "Weight_kg": 145
+            }
+        },
+
+        {
+            "name": "GRAVES-1020",
+            "values": {
+                "Engine_displacement_cc": 2048,
+                "Engine_power_ps": 160,
+                "Engine_speed_rpm": 5500,
+                "Top_speed_kmh": 225,
+                "Weight_kg": 191
+            }
+        },
+
+        {
+            "name": "HONDA-CBR-900-RR",
+            "values": {
+                "Engine_displacement_cc": 919,
+                "Engine_power_ps": 140,
+                "Engine_speed_rpm": 9800,
+                "Top_speed_kmh": 260,
+                "Weight_kg": 280
+            }
+        },
+
+        {
+            "name": "DUCATI-S4R",
+            "values": {
+                "Engine_displacement_cc": 997,
+                "Engine_power_ps": 113,
+                "Engine_speed_rpm": 8750,
+                "Top_speed_kmh": 240,
+                "Weight_kg": 206
+            }
+        },
+
+        {
+            "name": "HONDA-CBR-1100",
+            "values": {
+                "Engine_displacement_cc": 1137,
+                "Engine_power_ps": 170,
+                "Engine_speed_rpm": 10000,
+                "Top_speed_kmh": 300,
+                "Weight_kg": 220
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSX-R-1350",
+            "values": {
+                "Engine_displacement_cc": 1340,
+                "Engine_power_ps": 190,
+                "Engine_speed_rpm": 10900,
+                "Top_speed_kmh": 290,
+                "Weight_kg": 168
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSF-1200",
+            "values": {
+                "Engine_displacement_cc": 1200,
+                "Engine_power_ps": 125,
+                "Engine_speed_rpm": 10800,
+                "Top_speed_kmh": 240,
+                "Weight_kg": 190
+            }
+        },
+
+        {
+            "name": "BUELL-XB",
+            "values": {
+                "Engine_displacement_cc": 1430,
+                "Engine_power_ps": 145,
+                "Engine_speed_rpm": 6300,
+                "Top_speed_kmh": 250,
+                "Weight_kg": 207
+            }
+        },
+
+        {
+            "name": "BMW-R-1150-R",
+            "values": {
+                "Engine_displacement_cc": 1198,
+                "Engine_power_ps": 147,
+                "Engine_speed_rpm": 10000,
+                "Top_speed_kmh": 255,
+                "Weight_kg": 179
+            }
+        },
+
+        {
+            "name": "TG-1",
+            "values": {
+                "Engine_displacement_cc": 727,
+                "Engine_power_ps": 75,
+                "Engine_speed_rpm": 9900,
+                "Top_speed_kmh": 252,
+                "Weight_kg": 144
+            }
+        },
+
+        {
+            "name": "KAWASAKI-GPZ-750",
+            "values": {
+                "Engine_displacement_cc": 750,
+                "Engine_power_ps": 110,
+                "Engine_speed_rpm": 9000,
+                "Top_speed_kmh": 245,
+                "Weight_kg": 165
+            }
+        },
+
+        {
+            "name": "TRIUMPH",
+            "values": {
+                "Engine_displacement_cc": 600,
+                "Engine_power_ps": 98,
+                "Engine_speed_rpm": 11750,
+                "Top_speed_kmh": 235,
+                "Weight_kg": 200
+            }
+        },
+
+        {
+            "name": "SUZUKI-1200",
+            "values": {
+                "Engine_displacement_cc": 1200,
+                "Engine_power_ps": 122,
+                "Engine_speed_rpm": 7800,
+                "Top_speed_kmh": 235,
+                "Weight_kg": 200
+            }
+        },
+
+        {
+            "name": "HONDA-CBR-900-2",
+            "values": {
+                "Engine_displacement_cc": 898,
+                "Engine_power_ps": 129,
+                "Engine_speed_rpm": 11500,
+                "Top_speed_kmh": 270,
+                "Weight_kg": 185
+            }
+        },
+
+        {
+            "name": "YAMAHA-XV-1600",
+            "values": {
+                "Engine_displacement_cc": 1602,
+                "Engine_power_ps": 63,
+                "Engine_speed_rpm": 4000,
+                "Top_speed_kmh": 175,
+                "Weight_kg": 297
+            }
+        },
+
+        {
+            "name": "SUZUKI-GSXR-1300",
+            "values": {
+                "Engine_displacement_cc": 1299,
+                "Engine_power_ps": 176,
+                "Engine_speed_rpm": 9800,
+                "Top_speed_kmh": 295,
+                "Weight_kg": 190
+            }
+        },
+
+        {
+            "name": "MOTO-GUZZI-MGS-01",
+            "values": {
+                "Engine_displacement_cc": 1225,
+                "Engine_power_ps": 122,
+                "Engine_speed_rpm": 8000,
+                "Top_speed_kmh": 295,
+                "Weight_kg": 192
+            }
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "dataset": "airplane",
+
+    "features": {
+        "Power_kn": {
+            "direction": 1
+        },
+
+        "Moving_max_weight_kg": {
+            "direction": -1
+        },
+
+        "Speed_kmh": {
+            "direction": 1
+        },
+
+        "Max_altitude_m": {
+            "direction": 1
+        },
+
+        "Length_m": {
+            "direction": 1
+        },
+
+        "Height_m": {
+            "direction": 1
+        }
+    }
+}

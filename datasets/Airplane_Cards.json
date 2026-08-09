@@ -1,0 +1,348 @@
+{
+    "dataset_type": "airplane",
+
+    "features": {
+        "Power_kn": {
+            "unit": "kn"
+        },
+        "Moving_max_weight_kg": {
+            "unit": "kg"
+        },
+        "Speed_kmh": {
+            "unit": "km/h"
+        },
+        "Max_altitude_m": {
+            "unit": "m"
+        },
+        "Length_m": {
+            "unit": "m"
+        },
+        "Height_m": {
+            "unit": "m"
+        }
+    },
+
+    "cards": [
+        {
+            "name": "BERIEV-BE-200",
+            "values": {
+                "Power_kn": 148,
+                "Moving_max_weight_kg": 43000,
+                "Speed_kmh": 710,
+                "Max_altitude_m": 8000,
+                "Length_m": 32.05,
+                "Height_m": 8.90
+            }
+        },
+
+        {
+            "name": "BOEING-737-800",
+            "values": {
+                "Power_kn": 234,
+                "Moving_max_weight_kg": 79087,
+                "Speed_kmh": 800,
+                "Max_altitude_m": 12400,
+                "Length_m": 39.50,
+                "Height_m": 12.60
+            }
+        },
+
+        {
+            "name": "BOEING-F/A-18-HORNET",
+            "values": {
+                "Power_kn": 196,
+                "Moving_max_weight_kg": 29932,
+                "Speed_kmh": 1800,
+                "Max_altitude_m": 15500,
+                "Length_m": 18.50,
+                "Height_m": 4.87
+            }
+        },
+
+        {
+            "name": "ANTONOV-AN-225",
+            "values": {
+                "Power_kn": 1374,
+                "Moving_max_weight_kg": 600000,
+                "Speed_kmh": 820,
+                "Max_altitude_m": 10000,
+                "Length_m": 84.00,
+                "Height_m": 18.10
+            }
+        },
+
+        {
+            "name": "CONCORDE",
+            "values": {
+                "Power_kn": 676,
+                "Moving_max_weight_kg": 185065,
+                "Speed_kmh": 2170,
+                "Max_altitude_m": 15550,
+                "Length_m": 62.17,
+                "Height_m": 12.19
+            }
+        },
+
+        {
+            "name": "BOMBARDIER-C-R-J-700",
+            "values": {
+                "Power_kn": 123,
+                "Moving_max_weight_kg": 32885,
+                "Speed_kmh": 785,
+                "Max_altitude_m": 10600,
+                "Length_m": 32.41,
+                "Height_m": 7.32
+            }
+        },
+
+        {
+            "name": "GROB-SPN-G180",
+            "values": {
+                "Power_kn": 35,
+                "Moving_max_weight_kg": 6300,
+                "Speed_kmh": 754,
+                "Max_altitude_m": 12497,
+                "Length_m": 14.81,
+                "Height_m": 5.12
+            }
+        },
+
+        {
+            "name": "RAYTHEON-PREMIER-I",
+            "values": {
+                "Power_kn": 20,
+                "Moving_max_weight_kg": 5680,
+                "Speed_kmh": 835,
+                "Max_altitude_m": 12500,
+                "Length_m": 14.03,
+                "Height_m": 4.67
+            }
+        },
+
+        {
+            "name": "AIRBUS-A-310-300-M-R-T-T",
+            "values": {
+                "Power_kn": 476,
+                "Moving_max_weight_kg": 157000,
+                "Speed_kmh": 860,
+                "Max_altitude_m": 12000,
+                "Length_m": 46.66,
+                "Height_m": 15.81
+            }
+        },
+
+        {
+            "name": "DASSAULT-FALCON-2000",
+            "values": {
+                "Power_kn": 52,
+                "Moving_max_weight_kg": 16250,
+                "Speed_kmh": 878,
+                "Max_altitude_m": 15500,
+                "Length_m": 20.23,
+                "Height_m": 6.98
+            }
+        },
+
+        {
+            "name": "BOEING-C17-GLOBEMASTER",
+            "values": {
+                "Power_kn": 724,
+                "Moving_max_weight_kg": 265352,
+                "Speed_kmh": 740,
+                "Max_altitude_m": 13640,
+                "Length_m": 53.04,
+                "Height_m": 16.79
+            }
+        },
+
+        {
+            "name": "BOEING-F/A-RAPTOR",
+            "values": {
+                "Power_kn": 312,
+                "Moving_max_weight_kg": 27200,
+                "Speed_kmh": 2335,
+                "Max_altitude_m": 19812,
+                "Length_m": 19.55,
+                "Height_m": 5.10
+            }
+        },
+
+        {
+            "name": "TUPOLEV-TU-204-300",
+            "values": {
+                "Power_kn": 316,
+                "Moving_max_weight_kg": 107500,
+                "Speed_kmh": 850,
+                "Max_altitude_m": 13100,
+                "Length_m": 40.00,
+                "Height_m": 13.90
+            }
+        },
+        {
+    "name": "GEOPHYSICA-M-55",
+    "values": {
+        "Power_kn": 98,
+        "Moving_max_weight_kg": 24500,
+        "Speed_kmh": 760,
+        "Max_altitude_m": 21360,
+        "Length_m": 22.87,
+        "Height_m": 4.83
+    }
+},
+
+{
+    "name": "BOEING-747-SP",
+    "values": {
+        "Power_kn": 888,
+        "Moving_max_weight_kg": 317500,
+        "Speed_kmh": 880,
+        "Max_altitude_m": 10600,
+        "Length_m": 56.31,
+        "Height_m": 19.94
+    }
+},
+
+{
+    "name": "CANADAIR-GLOBALEXPRESS",
+    "values": {
+        "Power_kn": 130,
+        "Moving_max_weight_kg": 42356,
+        "Speed_kmh": 880,
+        "Max_altitude_m": 15500,
+        "Length_m": 29.45,
+        "Height_m": 7.62
+    }
+},
+
+{
+    "name": "AIRBUS-A-340-600",
+    "values": {
+        "Power_kn": 996,
+        "Moving_max_weight_kg": 365000,
+        "Speed_kmh": 890,
+        "Max_altitude_m": 12500,
+        "Length_m": 75.30,
+        "Height_m": 17.30
+    }
+},
+
+{
+    "name": "DASSAULT-RAFALE",
+    "values": {
+        "Power_kn": 150,
+        "Moving_max_weight_kg": 22500,
+        "Speed_kmh": 2350,
+        "Max_altitude_m": 16775,
+        "Length_m": 15.27,
+        "Height_m": 5.34
+    }
+},
+
+{
+    "name": "EMBRAER-195",
+    "values": {
+        "Power_kn": 164,
+        "Moving_max_weight_kg": 49000,
+        "Speed_kmh": 890,
+        "Max_altitude_m": 11000,
+        "Length_m": 38.65,
+        "Height_m": 10.55
+    }
+},
+
+{
+    "name": "SWEARINGEN-S-J-30",
+    "values": {
+        "Power_kn": 20,
+        "Moving_max_weight_kg": 5580,
+        "Speed_kmh": 825,
+        "Max_altitude_m": 13100,
+        "Length_m": 12.09,
+        "Height_m": 3.94
+    }
+},
+
+{
+    "name": "BOEING-E-3A",
+    "values": {
+        "Power_kn": 372,
+        "Moving_max_weight_kg": 147400,
+        "Speed_kmh": 855,
+        "Max_altitude_m": 11000,
+        "Length_m": 44.61,
+        "Height_m": 12.73
+    }
+},
+{
+    "name": "AIRBUS-A-339-200",
+    "values": {
+        "Power_kn": 601,
+        "Moving_max_weight_kg": 233000,
+        "Speed_kmh": 880,
+        "Max_altitude_m": 12400,
+        "Length_m": 59.00,
+        "Height_m": 16.83
+    }
+},
+
+{
+    "name": "AIRBUS-A-300-600-ST",
+    "values": {
+        "Power_kn": 525,
+        "Moving_max_weight_kg": 150000,
+        "Speed_kmh": 780,
+        "Max_altitude_m": 10000,
+        "Length_m": 56.16,
+        "Height_m": 17.25
+    }
+},
+
+{
+    "name": "ILYUSHIN-IL-76-M-F",
+    "values": {
+        "Power_kn": 628,
+        "Moving_max_weight_kg": 210000,
+        "Speed_kmh": 780,
+        "Max_altitude_m": 13100,
+        "Length_m": 53.19,
+        "Height_m": 14.45
+    }
+},
+
+{
+    "name": "EMBRAER-ERJ-135",
+    "values": {
+        "Power_kn": 66,
+        "Moving_max_weight_kg": 20000,
+        "Speed_kmh": 833,
+        "Max_altitude_m": 11300,
+        "Length_m": 26.33,
+        "Height_m": 6.76
+    }
+},
+
+{
+    "name": "AIRBUS-A-318-100",
+    "values": {
+        "Power_kn": 212,
+        "Moving_max_weight_kg": 68000,
+        "Speed_kmh": 860,
+        "Max_altitude_m": 11250,
+        "Length_m": 31.44,
+        "Height_m": 6.76
+    }
+},
+
+{
+    "name": "GULFSTREAM-G-1159-V-GOLF-V",
+    "values": {
+        "Power_kn": 132,
+        "Moving_max_weight_kg": 41277,
+        "Speed_kmh": 852,
+        "Max_altitude_m": 15500,
+        "Length_m": 29.40,
+        "Height_m": 7.70
+    }
+}
+    ]
+}

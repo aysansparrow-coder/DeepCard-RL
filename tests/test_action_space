@@ -1,0 +1,17 @@
+from core.environment import CardGameEnvironment
+
+
+env = CardGameEnvironment(
+    dataset="airplane"
+)
+
+
+obs, info = env.reset()
+
+
+print("Features:")
+print(env.feature_names)
+
+
+print("\nNumber of actions:")
+print(env.action_space_size)

@@ -1,0 +1,25 @@
+{
+    "dataset": "motorcycle",
+
+    "features": {
+        "Engine_displacement_cc": {
+            "direction": 1
+        },
+
+        "Engine_power_ps": {
+            "direction": 1
+        },
+
+        "Engine_speed_rpm": {
+            "direction": 1
+        },
+
+        "Top_speed_kmh": {
+            "direction": 1
+        },
+
+        "Weight_kg": {
+            "direction": -1
+        }
+    }
+}

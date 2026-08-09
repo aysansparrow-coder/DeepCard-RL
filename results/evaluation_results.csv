@@ -1,0 +1,5 @@
+Dataset,Opponent,Episodes,Wins,Losses,Draws,Win Rate,Loss Rate,Draw Rate,Average Reward,Average Length
+motorcycle,random,1000,893,61,46,0.893,0.061,0.046,23.814,247.769
+motorcycle,heuristic,1000,967,0,33,0.967,0.0,0.033,37.149,86.502
+airplane,random,1000,976,12,12,0.976,0.012,0.012,24.927,210.314
+airplane,heuristic,1000,977,21,2,0.977,0.021,0.002,71.215,176.912
